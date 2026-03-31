@@ -1,4 +1,4 @@
-# Marble Pulse
+# Neon Harbor
 
 Monochrome light-themed ops dashboard with Express API and static UI.
 

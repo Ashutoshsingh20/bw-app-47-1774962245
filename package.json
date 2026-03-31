@@ -1,7 +1,7 @@
 {
   "name": "bw-app-47-1774962245",
   "version": "1.0.0",
-  "description": "Marble Pulse monochrome ops dashboard",
+  "description": "Neon Harbor monochrome ops dashboard",
   "type": "module",
   "scripts": {
     "start": "node server.js"
